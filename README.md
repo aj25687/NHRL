@@ -10,5 +10,5 @@ Battle Ready Motor, Snaggletooth Blade: [Just Cuz Robotics](https://grabcad.com/
 Software Used: Autodesk Fusion 360 (not sponsored) 
 
 [Viewable Assembly Link](https://a360.co/4tRtMJZ) - May be more up-to-date than files in this repo
-[Viewable Chassis Link)(https://a360.co/4Br91XX)
+[Viewable Chassis Link](https://a360.co/4Br91XX)
 [Viewable Cover Link](Will be added once cover is updated to fit chassis)
